@@ -1,0 +1,13 @@
+# Keep local runtime data and author-only build material out of the public repository.
+logs/
+profiles/
+private/
+FlightDynamics/
+_internal/
+*.pcap
+*.pcapng
+*.log
+*.exe
+*.pyw
+*.zip
+__pycache__/
